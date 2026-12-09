@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf6">
-  <meta name="description" content="Explore coffee, cold drinks and something delicious to eat at Flamingos Coffee Bar in Jeffreys Bay.">
+  <meta name="description" content="See the coffee, cold drinks, breakfast and bakery menu at Flamingos Coffee Bar in Jeffreys Bay.">
   <title>Menu | Flamingos Coffee Bar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,30 +22,183 @@
     </div>
   </header>
   <main>
-    <section class="page-intro page-width">
-      <p class="eyebrow"><span class="eyebrow-dot"></span> Flamingos Coffee Bar</p>
-      <h1>Menu</h1>
-      <p class="page-lead">Coffee, iced drinks and food in Jeffreys Bay. Ask us what’s available today.</p>
+    <section class="page-intro page-width menu-intro">
+      <div class="menu-intro-copy">
+        <h1>Menu</h1>
+        <p class="page-lead">Coffee from the bar, breakfast from the kitchen, and a few things from the bakery. Prices are in rand.</p>
+      </div>
     </section>
-    <section class="menu-feature page-width">
-      <div class="menu-feature-photo"><img src="Assets/SaveClip.App_615563443_18011374754823691_4037512591094116379_n.jpg" alt="Iced signature drinks in colourful layers"></div>
-      <div class="menu-feature-copy"><p class="eyebrow">Drinks</p><h2>Coffee and iced drinks</h2><p>Espresso, milk-based coffee and colourful cold drinks. Check in with the team for the current selection.</p><a class="text-link" href="https://www.instagram.com/flamingos_coffeebar/" target="_blank" rel="noopener noreferrer">See recent posts on Instagram</a></div>
+    <section class="menu-reader" data-menu-book aria-label="Flamingos Coffee Bar menu flipbook">
+      <div class="menu-reader-inner page-width">
+        <div class="menu-reader-stage">
+          <div class="menu-book-page-stack" tabindex="0" aria-label="Flamingos Coffee Bar menu pages">
+            <section class="menu-page menu-cover" id="menu-page-cover" data-menu-page data-page-title="Cover" role="group" aria-label="Cover page">
+              <div class="menu-cover-art">
+                <img class="menu-cover-logo" src="Assets/Flamingos%20logo.jpg" alt="">
+                <p class="eyebrow">Jeffreys Bay</p>
+                <h2>Flamingos<br><span>Coffee Bar</span></h2>
+                <img class="menu-cover-photo" src="Assets/SaveClip.App_615563443_18011374754823691_4037512591094116379_n.jpg" alt="Three colourful iced drinks served at Flamingos Coffee Bar">
+                <p class="menu-cover-title">Menu</p>
+                <p class="menu-cover-location">Jeffreys Bay · South Africa</p>
+              </div>
+              <p class="menu-page-number">01 / 11</p>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-coffee" data-menu-page role="group" aria-label="Coffee menu page" hidden>
+              <p class="menu-page-number">02 / 11</p>
+              <h2 id="coffee-heading">Coffee</h2>
+              <ul class="menu-items">
+                <li><span>Espresso</span><strong>R28</strong></li>
+                <li><span>Americano</span><strong>R33</strong></li>
+                <li><span>Cortado</span><strong>R33</strong></li>
+                <li class="menu-item--sizes">
+                  <span>Cappuccino</span>
+                  <span class="menu-item-options"><span>250ml <strong>R38</strong></span><span>350ml <strong>R44</strong></span><span>500ml <strong>R51</strong></span></span>
+                </li>
+                <li><span>Flat white</span><strong>R36</strong></li>
+                <li><span>Latte</span><strong>R44</strong></li>
+                <li><span>Mocha</span><strong>R61</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-iced" data-menu-page role="group" aria-label="Iced coffee menu page" hidden>
+              <p class="menu-page-number">03 / 11</p>
+              <h2 id="iced-heading">Iced coffee</h2>
+              <ul class="menu-items">
+                <li><span>Iced latte</span><strong>R50</strong></li>
+                <li><span>Vietnamese</span><strong>R52</strong></li>
+                <li><span>Pelle-Felon</span><strong>R57</strong></li>
+                <li><span>Dairy Boy</span><strong>R65</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-hot-drinks" data-menu-page role="group" aria-label="Hot drinks menu page" hidden>
+              <p class="menu-page-number">04 / 11</p>
+              <h2 id="hot-drinks-heading">Hot drinks</h2>
+              <ul class="menu-items">
+                <li><span>Shook milk</span><strong>R55</strong></li>
+                <li class="menu-item--sizes">
+                  <span>Hot chocolate</span>
+                  <span class="menu-item-options"><span>Small <strong>R46</strong></span><span>Large <strong>R51</strong></span></span>
+                </li>
+                <li><span>Hot toffee</span><strong>R40</strong></li>
+                <li><span>Chai latte</span><strong>R36</strong></li>
+                <li><span>Dirty chai</span><strong>R51</strong></li>
+                <li><span>Red cappuccino</span><strong>R46</strong></li>
+                <li><span>Mesquite latte</span><strong>R42</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-cold-drinks" data-menu-page role="group" aria-label="Cold drinks menu page" hidden>
+              <p class="menu-page-number">05 / 11</p>
+              <h2 id="cold-drinks-heading">Cold drinks</h2>
+              <ul class="menu-items">
+                <li><span>Juice</span><strong>R29</strong></li>
+                <li><span>San Pellegrino</span><strong>R45</strong></li>
+                <li><span>Bottled water</span><strong>R20</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-matcha" data-menu-page role="group" aria-label="Matcha and frappes menu page" hidden>
+              <p class="menu-page-number">06 / 11</p>
+              <h2 id="matcha-heading">Matcha & frappes</h2>
+              <ul class="menu-items">
+                <li><span>Matcha latte / iced</span><strong>R77</strong></li>
+                <li><span>Icy mango matcha</span><strong>R87</strong></li>
+                <li><span>Matcha frappe</span><strong>R97</strong></li>
+                <li><span>Frappe</span><strong>R78</strong></li>
+              </ul>
+              <p class="menu-group-note">Choose espresso, rooibos or mesquite as the base; syrups include vanilla, hazelnut, salted caramel and white chocolate.</p>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-breakfast" data-menu-page role="group" aria-label="Breakfast menu page" hidden>
+              <p class="menu-page-number">07 / 11</p>
+              <h2 id="breakfast-heading">Breakfast</h2>
+              <ul class="menu-items menu-food-items">
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>Peanut butter oat cup</span><strong>R60</strong></div>
+                  <p>Overnight oats with peanut butter and chia, topped with chocolate, granola, fruit and coconut.</p>
+                </li>
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>Flapjack stack</span><strong>R60</strong></div>
+                  <p>Three flapjacks with Jack-Jack syrup, butter and berry coulis.</p>
+                </li>
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>Brekkie bun</span><strong>R79</strong></div>
+                  <p>Sourdough milk bun with a mini cheese omelette, bacon, pickled onion and tomato sauce.</p>
+                </li>
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>Egg Breakfast Burger</span><strong>Price not listed</strong></div>
+                  <p>Mentioned on the Google listing; check availability in store.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-lunch" data-menu-page role="group" aria-label="Lunch menu page" hidden>
+              <p class="menu-page-number">08 / 11</p>
+              <h2 id="lunch-heading">Lunch</h2>
+              <ul class="menu-items menu-food-items">
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>Toastie</span><strong>R75</strong></div>
+                  <p>Sourdough, mature cheddar and tomato, with house tomato dipping sauce.</p>
+                </li>
+                <li class="menu-item--description">
+                  <div class="menu-item-heading"><span>BLT sandwich</span><strong>R86</strong></div>
+                  <p>Bacon, lettuce and tomato with smoky mayo on sourdough.</p>
+                </li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-bakery" data-menu-page role="group" aria-label="Bakery menu page" hidden>
+              <p class="menu-page-number">09 / 11</p>
+              <h2 id="bakery-heading">Bakery</h2>
+              <ul class="menu-items">
+                <li><span>Fluffy sourdough</span><strong>R55</strong></li>
+                <li><span>Burnt butter brownie</span><strong>R35</strong></li>
+                <li><span>Berry brownie</span><strong>R40</strong></li>
+                <li><span>Chocolate chip cookie</span><strong>R32</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-food-add-ons" data-menu-page role="group" aria-label="Food add-ons menu page" hidden>
+              <p class="menu-page-number">10 / 11</p>
+              <h2 id="food-add-ons-heading">Food add-ons</h2>
+              <ul class="menu-items">
+                <li><span>Bacon</span><strong>R20</strong></li>
+                <li><span>Hashbrown</span><strong>R15</strong></li>
+                <li><span>Blueberries</span><strong>R10</strong></li>
+                <li><span>Dark chocolate chips</span><strong>R15</strong></li>
+                <li><span>Egg</span><strong>R8</strong></li>
+                <li><span>Cheese</span><strong>R15</strong></li>
+                <li><span>Hummus</span><strong>R15</strong></li>
+                <li><span>Slice of toast</span><strong>R10</strong></li>
+              </ul>
+            </section>
+            <section class="menu-page menu-group" id="menu-page-coffee-add-ons" data-menu-page role="group" aria-label="Coffee add-ons menu page" hidden>
+              <p class="menu-page-number">11 / 11</p>
+              <h2 id="coffee-add-ons-heading">Coffee add-ons</h2>
+              <ul class="menu-items">
+                <li><span>Decaf</span><strong>R5</strong></li>
+                <li><span>Oat milk</span><strong>R10</strong></li>
+                <li><span>Cream</span><strong>R10</strong></li>
+                <li><span>Honey</span><strong>R5</strong></li>
+                <li><span>Syrup</span><strong>R10</strong></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+        <div class="menu-book-navigation">
+          <p class="menu-swipe-hint">Swipe to turn</p>
+          <label class="menu-page-jump"><span class="menu-page-jump-label">Go to</span>
+            <select data-menu-jump aria-label="Jump to a menu section">
+              <option value="menu-page-cover">Cover</option>
+              <option value="menu-page-coffee">Coffee</option>
+              <option value="menu-page-iced">Iced coffee</option>
+              <option value="menu-page-hot-drinks">Hot drinks</option>
+              <option value="menu-page-cold-drinks">Cold drinks</option>
+              <option value="menu-page-matcha">Matcha &amp; frappes</option>
+              <option value="menu-page-breakfast">Breakfast</option>
+              <option value="menu-page-lunch">Lunch</option>
+              <option value="menu-page-bakery">Bakery</option>
+              <option value="menu-page-food-add-ons">Food add-ons</option>
+              <option value="menu-page-coffee-add-ons">Coffee add-ons</option>
+            </select>
+          </label>
+        </div>
+      </div>
     </section>
-    <section class="menu-categories page-width section-space">
-      <article class="menu-category">
-        <div><p class="eyebrow">Coffee</p><h2>From the coffee bar</h2><p>Espresso, flat whites, cappuccinos and lattes. Ask us about the coffee we’re pouring today.</p></div>
-        <img src="Assets/SaveClip.App_470481767_17966877497823691_7498066590831276489_n.jpg" alt="A cup of coffee served at Flamingos">
-      </article>
-      <article class="menu-category">
-        <div><p class="eyebrow">Cold drinks</p><h2>Iced favourites</h2><p>Iced coffee and colourful cold drinks. Ask in store about the current selection.</p></div>
-        <img src="Assets/SaveClip.App_615885378_18011374745823691_525192431108244140_n.jpg" alt="A green iced drink from Flamingos Coffee Bar">
-      </article>
-      <article class="menu-category">
-        <div><p class="eyebrow">Food</p><h2>Sandwiches and meals</h2><p>See what’s on the menu when you visit; the available dishes can change through the day.</p></div>
-        <img src="Assets/SaveClip.App_553268063_17999449391823691_2583086697168283590_n.jpg" alt="A toasted breakfast sandwich served at Flamingos">
-      </article>
-      <p class="menu-note">Our menu and availability can change through the day. Pop in or message us on Instagram for today’s selection and prices.</p>
-    </section>
+    <p class="menu-note page-width">Prices are transcribed from photographed menus posted about 10 months ago and may have changed. Please check with Flamingos for current prices and availability.</p>
     <section class="visit-banner"><div class="visit-banner-inner page-width"><div><p class="eyebrow">Jeffreys Bay</p><h2>Visit Flamingos</h2><p>Find our location and opening hours.</p></div><a class="button button-light" href="visit.html">Find us</a></div></section>
   </main>
   <footer class="site-footer"><div class="footer-main page-width"><a class="brand footer-brand" href="index.html"><img src="Assets/Flamingos%20logo.jpg" alt=""><span>Flamingos <small>COFFEE BAR</small></span></a><p>Coffee Bar<br>Jeffreys Bay, South Africa.</p><nav class="footer-socials" aria-label="Social media and reviews"><a class="social-link" href="https://www.instagram.com/flamingos_coffeebar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/></svg></a><a class="social-link" href="https://www.facebook.com/p/flamingos_coffeebar-100089779772255/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.4 21v-8h2.8l.4-3h-3.2V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4.1V10H7.8v3h2.7v8h2.9Z"/></svg></a><a class="social-link" href="https://www.tripadvisor.com/Restaurant_Review-g469383-d25438534-Reviews-Flamingos_Coffee_Bar_J_bay-Jeffreys_Bay_Eastern_Cape.html" target="_blank" rel="noopener noreferrer" aria-label="Flamingos Coffee Bar on TripAdvisor (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 8.5C5 6.2 8.1 5 12 5s7 1.2 9.5 3.5l-2 2.1a5 5 0 1 1-7.5-1.1 5 5 0 1 1-7.5 1.1l-2-2.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/><circle cx="8" cy="13" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="13" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="13" r=".7" fill="currentColor"/><circle cx="16" cy="13" r=".7" fill="currentColor"/></svg></a></nav></div><div class="footer-bottom page-width"><span>© <span data-year>2026</span> Flamingos Coffee Bar</span><span>Jeffreys Bay, South Africa</span></div></footer>
