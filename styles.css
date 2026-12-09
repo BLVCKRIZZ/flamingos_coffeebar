@@ -34,9 +34,10 @@ h2 { margin-bottom: 14px; font-size: clamp(28px, 3vw, 38px); }
 h3 { margin-bottom: 6px; font-size: 20px; }
 .eyebrow { margin-bottom: 14px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .19em; line-height: 1.4; text-transform: uppercase; }
 .eyebrow-dot { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: var(--coral); vertical-align: 1px; }
-.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr); align-items: center; gap: clamp(24px, 4vw, 48px); padding-top: 24px; padding-bottom: 30px; }
+.hero { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.45fr); align-items: center; gap: clamp(20px, 3vw, 40px); padding-top: 24px; padding-bottom: 30px; }
 .hero-copy { min-width: 0; }
-.hero-copy h1 { max-width: 540px; font-size: clamp(42px, 4vw, 54px); line-height: 1.12; }
+.hero-copy h1 { max-width: 540px; font-size: clamp(40px, 3.8vw, 52px); line-height: 1.12; }
+.hero-wordmark { width: clamp(210px, 22vw, 280px); height: auto; margin-top: 3px; }
 .hero-intro { max-width: 390px; margin-bottom: 21px; color: var(--muted); font-size: 15px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 23px; }
 .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 22px; padding: 0 20px; font-size: 12px; font-weight: 600; text-decoration: none; transition: transform .2s, background .2s; }
@@ -46,10 +47,8 @@ h3 { margin-bottom: 6px; font-size: 20px; }
 .button-light { background: var(--paper); color: var(--ink); }
 .button-light:hover { background: #fff; }
 .text-link { display: inline-flex; align-items: center; gap: 11px; border-bottom: 1px solid var(--coral); padding-bottom: 4px; font-size: 12px; font-weight: 600; text-decoration: none; }
-.hero-visual { position: relative; height: clamp(300px, 32vw, 460px); isolation: isolate; }
-.hero-visual::after { position: absolute; z-index: 1; inset: 0; background: linear-gradient(90deg, var(--paper) 0%, transparent 20%, transparent 82%, var(--paper) 100%), linear-gradient(0deg, var(--paper) 0%, transparent 15%, transparent 85%, var(--paper) 100%); content: ""; pointer-events: none; }
-.hero-photo { width: 100%; height: 100%; object-fit: cover; object-position: center 70%; }
-.photo-caption { position: absolute; z-index: 2; right: 12px; bottom: 10px; padding: 6px 9px; background: rgba(255,250,246,.88); color: var(--muted); font-size: 10px; }
+.hero-visual { height: clamp(340px, 36vw, 510px); }
+.hero-photo { width: 100%; height: 100%; border-radius: 3px; object-fit: cover; object-position: center 68%; }
 .welcome-band { background: var(--cream); }
 .welcome-inner { min-height: 172px; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding-top: 30px; padding-bottom: 30px; }
 .welcome-inner .eyebrow { align-self: flex-start; margin-top: 18px; }
@@ -60,10 +59,9 @@ h3 { margin-bottom: 6px; font-size: 20px; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-bottom: 39px; }
 .section-heading h2 { margin-bottom: 0; font-size: clamp(28px, 3vw, 38px); }
 .section-heading .text-link { flex: 0 0 auto; margin-bottom: 8px; }
-.highlight-grid { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start; gap: 24px; }
+.highlight-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 24px; }
 .highlight-card { display: flex; flex-direction: column; text-decoration: none; }
 .highlight-card img { width: 100%; height: 350px; margin-bottom: 16px; object-fit: cover; }
-.highlight-offset { margin-top: 25px; }
 .highlight-index { margin-bottom: 5px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .1em; }
 .highlight-title { font-size: 19px; font-weight: 700; }
 .visit-banner { background: var(--coral); }
@@ -110,9 +108,8 @@ h3 { margin-bottom: 6px; font-size: 20px; }
 .story-copy .button { margin-top: 8px; }
 .story-gallery { padding-top: 0; padding-bottom: 78px; }
 .story-gallery .section-heading { margin-bottom: 24px; }
-.story-gallery-grid { display: grid; grid-template-columns: 1.1fr 1fr .9fr; align-items: start; gap: 20px; }
+.story-gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 20px; }
 .story-gallery-grid figure { margin: 0; }
-.story-gallery-grid figure:nth-child(2) { margin-top: 22px; }
 .story-gallery-grid img { width: 100%; height: 250px; object-fit: cover; }
 .story-gallery-grid figcaption { padding-top: 8px; color: var(--muted); font-size: 12px; }
 .visit-content { display: grid; grid-template-columns: 1fr .85fr; gap: clamp(45px, 8vw, 100px); padding-top: 5px; padding-bottom: 90px; }
@@ -156,16 +153,15 @@ h3 { margin-bottom: 6px; font-size: 20px; }
   .hero { grid-template-columns: 1fr; gap: 14px; padding-top: 26px; padding-bottom: 28px; }
   .hero-copy h1 { font-size: clamp(35px, 9.5vw, 43px); }
   .hero-intro { max-width: 340px; margin-bottom: 16px; font-size: 14px; }
-  .hero-visual { height: max(220px, min(68vw, 300px)); }
+  .hero-visual { height: clamp(270px, 74vw, 340px); }
   .welcome-inner { min-height: 150px; flex-wrap: wrap; gap: 4px 14px; padding-top: 24px; padding-bottom: 24px; }
   .welcome-inner .eyebrow { width: 100%; margin-top: 0; margin-bottom: 4px; }
-  .welcome-inner p { font-size: 22px; }
+  .welcome-inner p { font-size: 19px; }
   .section-space { padding-top: 54px; padding-bottom: 60px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 16px; margin-bottom: 28px; }
   .section-heading h2 { font-size: 29px; }
   .highlight-grid { grid-template-columns: 1fr; gap: 25px; }
   .highlight-card img { height: min(100vw, 410px); margin-bottom: 11px; }
-  .highlight-offset { margin-top: 0; }
   .visit-banner-inner { min-height: 230px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 19px; padding-top: 35px; padding-bottom: 35px; }
   .visit-banner h2 { font-size: 30px; }
   .footer-main { align-items: flex-start; flex-direction: column; gap: 17px; padding-top: 27px; padding-bottom: 24px; }
