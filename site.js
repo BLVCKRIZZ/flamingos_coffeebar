@@ -60,7 +60,6 @@ document.querySelectorAll("[data-menu-book]").forEach((book) => {
   pageStack.addEventListener("pointerdown", (event) => {
     if (event.isPrimary && (event.pointerType === "touch" || event.pointerType === "pen")) {
       swipeStart = { x: event.clientX, y: event.clientY, pointerId: event.pointerId };
-      pageStack.setPointerCapture(event.pointerId);
     }
   });
   pageStack.addEventListener("pointerup", (event) => {
