@@ -186,7 +186,6 @@ main > .visit-banner { margin-top: 20px; }
   .visit-photo { min-height: 480px; }
 }
 @media (max-width: 580px) {
-  html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
   .page-width, .header-inner { width: calc(100% - 36px); }
   .header-inner { gap: 0 8px; }
   .brand { gap: 8px; font-size: 15px; }
@@ -221,7 +220,7 @@ main > .visit-banner { margin-top: 20px; }
   .menu-book-navigation { gap: 12px; font-size: 10px; }
   .menu-page-jump { gap: 5px; }
   .menu-page-jump select { min-width: 0; max-width: 155px; min-height: 32px; font-size: 11px; }
-  .menu-page { overflow: hidden; touch-action: none; padding: 18px 16px; }
+  .menu-page { padding: 18px 16px; }
   .menu-page-number { margin-bottom: 6px; }
   .menu-group h2 { margin-bottom: 14px; }
   .menu-items li { padding: 6px 0; font-size: 13px; }
