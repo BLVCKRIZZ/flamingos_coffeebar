@@ -58,8 +58,9 @@ document.querySelectorAll("[data-menu-book]").forEach((book) => {
   let swipeStart = null;
   let suppressClickUntil = 0;
   pageStack.addEventListener("pointerdown", (event) => {
-    if (event.pointerType === "touch" || event.pointerType === "pen") {
+    if (event.isPrimary && (event.pointerType === "touch" || event.pointerType === "pen")) {
       swipeStart = { x: event.clientX, y: event.clientY, pointerId: event.pointerId };
+      pageStack.setPointerCapture(event.pointerId);
     }
   });
   pageStack.addEventListener("pointerup", (event) => {
