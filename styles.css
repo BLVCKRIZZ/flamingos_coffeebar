@@ -101,7 +101,7 @@ h3 { margin-bottom: 6px; font-size: 20px; }
 .menu-page-jump select:focus-visible { outline: 2px solid var(--coral-dark); outline-offset: 3px; }
 .menu-book-page-stack::before, .menu-book-page-stack::after { position: absolute; z-index: 0; inset: 3px -4px -3px 4px; border: 1px solid #ddc9bf; background: #f3e7df; content: ""; }
 .menu-book-page-stack::after { inset: 1px -2px -1px 2px; background: #fbf3ee; }
-.menu-page { position: absolute; z-index: 1; inset: 0; overflow-y: auto; padding: clamp(28px, 4vw, 42px); border: 1px solid #e8d8d1; background-color: #fffaf6; background-image: linear-gradient(90deg, rgba(93, 60, 44, .075), transparent 26px), repeating-linear-gradient(0deg, rgba(105, 72, 55, .008) 0 1px, transparent 1px 6px), radial-gradient(ellipse at 78% 12%, rgba(255, 255, 255, .8), transparent 68%); box-shadow: 0 10px 30px rgba(0, 0, 0, .28); color: var(--ink); transform-origin: left center; transform-style: preserve-3d; backface-visibility: hidden; }
+.menu-page { position: absolute; z-index: 1; inset: 0; overflow-y: auto; overscroll-behavior-x: none; touch-action: pan-y; padding: clamp(28px, 4vw, 42px); border: 1px solid #e8d8d1; background-color: #fffaf6; background-image: linear-gradient(90deg, rgba(93, 60, 44, .075), transparent 26px), repeating-linear-gradient(0deg, rgba(105, 72, 55, .008) 0 1px, transparent 1px 6px), radial-gradient(ellipse at 78% 12%, rgba(255, 255, 255, .8), transparent 68%); box-shadow: 0 10px 30px rgba(0, 0, 0, .28); color: var(--ink); transform-origin: left center; transform-style: preserve-3d; backface-visibility: hidden; }
 .menu-page[hidden] { display: none; }
 .menu-page.is-turning-forward { transform-origin: right center; animation: menu-page-turn-forward 700ms cubic-bezier(.2, .7, .2, 1) both; }
 .menu-page.is-turning-back { transform-origin: left center; animation: menu-page-turn-back 700ms cubic-bezier(.2, .7, .2, 1) both; }
@@ -186,6 +186,7 @@ main > .visit-banner { margin-top: 20px; }
   .visit-photo { min-height: 480px; }
 }
 @media (max-width: 580px) {
+  html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
   .page-width, .header-inner { width: calc(100% - 36px); }
   .header-inner { gap: 0 8px; }
   .brand { gap: 8px; font-size: 15px; }
@@ -220,7 +221,7 @@ main > .visit-banner { margin-top: 20px; }
   .menu-book-navigation { gap: 12px; font-size: 10px; }
   .menu-page-jump { gap: 5px; }
   .menu-page-jump select { min-width: 0; max-width: 155px; min-height: 32px; font-size: 11px; }
-  .menu-page { padding: 18px 16px; }
+  .menu-page { overflow: hidden; touch-action: none; padding: 18px 16px; }
   .menu-page-number { margin-bottom: 6px; }
   .menu-group h2 { margin-bottom: 14px; }
   .menu-items li { padding: 6px 0; font-size: 13px; }
