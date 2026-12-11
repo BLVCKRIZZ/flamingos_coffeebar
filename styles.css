@@ -84,9 +84,10 @@ h3 { margin-bottom: 6px; font-size: 20px; }
 .page-intro { padding-top: 68px; padding-bottom: 42px; }
 .page-intro h1 { margin-bottom: 16px; font-size: clamp(40px, 4.2vw, 56px); }
 .page-lead { max-width: 510px; margin-bottom: 0; color: var(--muted); font-size: 16px; }
-.menu-intro { display: block; padding-bottom: 30px; }
-.menu-intro-copy { max-width: 700px; }
+.menu-intro { display: block; padding: 44px 0 16px; text-align: center; }
+.menu-intro-copy { max-width: 700px; margin-inline: auto; }
 .menu-intro-copy h1 { margin-bottom: 12px; }
+.menu-intro-copy .page-lead { margin-inline: auto; }
 .menu-reader { padding: 0 0 24px; background: transparent; color: var(--ink); }
 .menu-reader-inner { display: flex; flex-direction: column; }
 .menu-reader-stage { display: flex; justify-content: center; padding: 8px 0 10px; }
@@ -161,12 +162,13 @@ main > .visit-banner { margin-top: 20px; }
 .visit-content { display: grid; grid-template-columns: 1fr .85fr; gap: clamp(45px, 8vw, 100px); padding-top: 5px; padding-bottom: 90px; }
 .visit-details { display: flex; flex-direction: column; gap: 30px; }
 .detail-block { display: grid; grid-template-columns: 42px 1fr; gap: 16px; padding-bottom: 27px; border-bottom: 1px solid var(--line); }
-.detail-icon { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--coral); border-radius: 50%; color: var(--coral-dark); font-size: 19px; }
+.detail-icon { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--coral); border-radius: 50%; color: var(--coral-dark); }
+.detail-icon svg { display: block; width: 19px; height: 19px; }
 .detail-block .eyebrow { margin-bottom: 7px; }
 .detail-block h2 { margin-bottom: 9px; font-size: 23px; letter-spacing: -.01em; }
 .detail-block p:not(.eyebrow) { margin-bottom: 11px; color: var(--muted); font-size: 12px; }
 .detail-block .small-note { margin-top: -3px; font-size: 11px !important; }
-.detail-block .text-link { font-size: 11px; }
+.detail-block .text-link { display: flex; width: fit-content; min-height: 44px; align-items: center; margin-top: 6px; padding: 8px 0; font-size: 11px; }
 .visit-photo { position: relative; min-height: 530px; }
 .visit-photo img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
 .photo-label { position: absolute; right: 0; bottom: 0; padding: 11px 14px; background: var(--paper); font-size: 12px; }
@@ -216,7 +218,7 @@ main > .visit-banner { margin-top: 20px; }
   .page-intro { padding-top: 58px; padding-bottom: 38px; }
   .page-intro h1 { font-size: clamp(39px, 10vw, 50px); }
   .page-lead { font-size: 14px; }
-  .menu-intro { padding-bottom: 24px; }
+  .menu-intro { padding-top: 36px; padding-bottom: 16px; }
   .menu-reader { padding: 0 0 22px; }
   .menu-reader-stage { padding: 4px 0 8px; }
   .menu-book-page-stack { width: min(100%, 340px, 48vh); aspect-ratio: .6; }
