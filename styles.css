@@ -25,7 +25,6 @@ a { color: inherit; }
 .main-nav a { position: relative; padding: 8px 0; color: var(--muted); font-size: 13px; font-weight: 600; text-decoration: none; transition: color .2s ease; }
 .main-nav a:hover, .main-nav a[aria-current="page"] { color: var(--ink); }
 .main-nav a[aria-current="page"]::after { position: absolute; right: 0; bottom: 1px; left: 0; height: 2px; background: var(--coral); content: ""; }
-.header-cta { padding: 12px 17px; border: 1px solid var(--ink); border-radius: 2px; font-size: 12px; font-weight: 600; text-decoration: none; transition: background .2s, color .2s; }
 .header-cta:hover { background: var(--ink); color: var(--paper); }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: -.025em; line-height: 1.2; }
